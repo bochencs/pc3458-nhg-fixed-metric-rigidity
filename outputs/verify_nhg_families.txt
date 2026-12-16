@@ -1,0 +1,4 @@
+PASS: exponent, coupling, weighted identity integrand
+PASS: 5D Myers-Perry S³ scalar, A, Q, both h and F
+PASS: round unit S³, lambda1=8/3, center dimension 0, rank Q=3
+PASS: Kerr × circle scalar, A, Q, both h and F
